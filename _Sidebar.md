@@ -1,7 +1,7 @@
   * [About Conimals]()
   * [Team Rule]()
   * [기획]()
-    * [프로젝트 요구사항]()
+    * [프로젝트 요구사항](https://github.com/codestates/conimals/wiki/Requirements)
     * [Wireframe]()
     * [DB Schema]()
     * [Prototype]()
