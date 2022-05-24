@@ -2,7 +2,7 @@
 
 ## Logo
 <p class="logo" align="center">
-  <img width="300" height="300" src="https://user-images.githubusercontent.com/91008736/169950907-bc42196a-c11b-43d8-b5ce-010e8e52feb2.svg"/>
+  <img width="300" height="300" src="https://user-images.githubusercontent.com/74203440/169957702-452b79df-6d21-4c1f-bd94-bf7f6dc3fa16.svg"/>
 </p>
 
 ## About
