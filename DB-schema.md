@@ -1,4 +1,4 @@
-## conimals DB Schema Design
+## Conimals DB Schema Design
 
 [DBdiagram을 활용한 스키마 디자인](https://dbdiagram.io/d/628c6fb7f040f104c183a532)
 
