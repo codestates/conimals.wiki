@@ -177,7 +177,7 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 * Node v16.15.0
 * NPM v8.5.5
 
-### Time Table in Project Meeting
+### Time Table in Project Meeting(Weekday)
 |시간|to-do|
 |------|---|
 |09:00 ~ 10:00|전날 세운 계획 확인 및 재정비|
@@ -187,6 +187,18 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 |17:30 ~ 19:00|저녁|
 |19:00 ~ 21:50|daily task 이행|
 |21:50 ~ 22:00|회고 형식의 이야기 및 다음 날 계획 수립|
+
+
+### Time Table in Project Meeting(Weekend)
+* 토요일: 휴식 및 공부(코드 작성을 해도 됨. 다만 커밋과 머지는 되도록 일요일에 같이 의논 후 하기)
+* 일요일 시간표
+
+|시간|to-do|
+|------|---|
+|11:00 ~ 12:00|전날 작성한 코드 리뷰 및 재정비 시간|
+|12:00 ~ 13:00|점심|
+|13:00 ~ 17:50|daily task 이행|
+|17:50 ~ 18:00|당일 코드 리뷰 및 다음 날 계획 수립|
 
 
 ### How can we solving problem
