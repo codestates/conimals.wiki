@@ -1,4 +1,4 @@
-  * [About Conimals]()
+  * [About Conimals](https://github.com/codestates/conimals/wiki)
   * [Team Rule](https://github.com/codestates/conimals/wiki/Team-Rule)
   * [기획]()
     * [프로젝트 요구사항](https://github.com/codestates/conimals/wiki/Requirements)
