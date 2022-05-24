@@ -2,7 +2,7 @@
 
 ## Logo
 
-file:///Users/ys/Downloads/Conimals_logo.svg
+![](file:///Users/ys/Downloads/Conimals_logo.svg)
 
 ## About
 
