@@ -5,7 +5,7 @@
 <p class="logo" align="center">
   <img width="300" height="300" src="https://user-images.githubusercontent.com/91008736/169950907-bc42196a-c11b-43d8-b5ce-010e8e52feb2.svg"/>
 </p>
-.class { background-color=black; }
+.logo { background-color=black; }
 
 ## About
 
