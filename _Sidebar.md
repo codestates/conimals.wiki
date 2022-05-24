@@ -5,6 +5,6 @@
     * [Sitemap](https://github.com/codestates/conimals/wiki/%08conimals-sitemap)
     * [Wireframe]()
     * [Prototype]()
-    * [DB Schema]()
+    * [DB Schema](https://dbdiagram.io/d/628c6fb7f040f104c183a532)
     * [System Architecture]()
     * [API Documents]()
