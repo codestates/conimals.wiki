@@ -1,8 +1,5 @@
   * [About Conimals](https://github.com/codestates/conimals/wiki)
   * [Team Rule](https://github.com/codestates/conimals/wiki/Team-Rule)
-    * [PR Convention]()
-    * [Commit convention]()
-    * [Code convention]()
   * [기획]()
     * [프로젝트 요구사항](https://github.com/codestates/conimals/wiki/Requirements)
     * [Sitemap](https://github.com/codestates/conimals/wiki/%08conimals-sitemap)
