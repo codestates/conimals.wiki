@@ -2,8 +2,8 @@
 
 ## Logo
 
-<p align="center" width="200" height="200">
-  <img src="https://user-images.githubusercontent.com/91008736/169950907-bc42196a-c11b-43d8-b5ce-010e8e52feb2.svg"/>
+<p align="center" >
+  <img width="200" height="200" src="https://user-images.githubusercontent.com/91008736/169950907-bc42196a-c11b-43d8-b5ce-010e8e52feb2.svg"/>
 </p>
 
 ## About
