@@ -4,7 +4,7 @@
     * [프로젝트 요구사항](https://github.com/codestates/conimals/wiki/Requirements)
     * [Sitemap](https://github.com/codestates/conimals/wiki/%08conimals-sitemap)
     * [Wireframe]()
-    * [Prototype]()
+    * [Prototype](https://github.com/codestates/conimals/wiki/Prototype)
     * [DB Schema](https://github.com/codestates/conimals/wiki/DB-schema)
     * [System Architecture](https://github.com/codestates/conimals/wiki/System-Architecture)
     * [API Documents](https://github.com/codestates/conimals/wiki/API-Documents)
