@@ -1,1 +1,1 @@
-[figma를 이용한 프로토타입](https://www.figma.com/file/UaxfvREXHGti7MaxzeW2h2/Untitled?node-id=13%3A4254)
+[figma를 이용한 프로토타입](https://www.figma.com/file/UaxfvREXHGti7MaxzeW2h2/Conimals-%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85?node-id=13%3A4254)
