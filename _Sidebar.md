@@ -6,5 +6,5 @@
     * [Wireframe]()
     * [Prototype]()
     * [DB Schema](https://github.com/codestates/conimals/wiki/DB-schema)
-    * [System Architecture]()
+    * [System Architecture](https://github.com/codestates/conimals/wiki/System-Architecture)
     * [API Documents]()
