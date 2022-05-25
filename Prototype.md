@@ -1,0 +1,1 @@
+[figma를 이용한 프로토타입](https://www.figma.com/file/UaxfvREXHGti7MaxzeW2h2/Untitled?node-id=13%3A4254)
