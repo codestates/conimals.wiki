@@ -8,7 +8,8 @@ Bare minimum requirements
 
 Advanced Challenge
 
-* 
+* 자체 로그인이 아닌 소셜 로그인을 통한 회원가입을 가능하게 한다.
+* 자체 회원가입을 진행할 때 이메일 인증을 통한 가입을 한다.
 
 Nightmare
 * 보호소에서 분양을 받고 싶은 일반 사용자와 보호소의 연결을 위한 채팅 기능을 구현한다.
