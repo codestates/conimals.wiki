@@ -7,6 +7,7 @@ Bare minimum requirements
 * 일반 사용자들을 위한 게시판을 생성하여 분양받은 반려동물에 대한 게시글을 작성하여 상호작용(좋아요, 댓글 등)을 할 수 있도록 한다.
 
 Advanced Challenge
+
 * 
 
 Nightmare
