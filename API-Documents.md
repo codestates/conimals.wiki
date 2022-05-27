@@ -1,1 +1,1 @@
-[gitbook을 활용한 api docs](https://app.gitbook.com/o/n67pswTuPdhEz51B7VK8/s/FgS0YbuVpj4EjCsiRTO1/)
+[gitbook을 활용한 api docs](https://team-petmily.gitbook.io/untitled/)
