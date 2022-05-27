@@ -1,5 +1,5 @@
-### 프로젝트 요구사항
-Bare minimum requirements
+## 프로젝트 요구사항
+## Bare minimum requirements
 
 ### 클라이언트
 * 기본적인 로그인 기능 (회원가입, 로그인, 로그아웃, 마이페이지, 회원탈퇴 기능 구현)
@@ -15,7 +15,7 @@ Bare minimum requirements
 * EC2, S3, RDS를 활용한 AWS 배포
 * 배포 후 에러핸들링
 
-Advanced Challenge
+## Advanced Challenge
 
 ### 클라이언트
 * 자체 로그인이 아닌 소셜 로그인을 통한 회원가입을 가능하게 한다.
@@ -31,7 +31,7 @@ Advanced Challenge
 * 도메인 구입, https 적용
 * 배포 자동화 
 
-Nightmare
+## Nightmare
 * 보호소에서 분양을 받고 싶은 일반 사용자와 보호소의 연결을 위한 채팅 기능을 구현한다.
 * 모든 팀원의 도커사용
 * 타입스크립트로 완벽한 리팩토링
