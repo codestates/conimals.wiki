@@ -30,7 +30,7 @@
 
 - Position: Back-end
 - Stack : NODE js, EXPRESS, MYSql, Sequelize, AWS
-- main kick: 
+- main kick: 사용자 및 게시글 CRUD
 
 ### 정민규
 
@@ -42,4 +42,4 @@
 
 - Position: Front-end
 - Stack : React.js, Styled-Component
-- main kick: 
+- main kick: 회원가입, 로그인, 로그아웃, 마이페이지, 회원 정보 수정, 카카오 Oauth 로그인, 반려동물 적합도 테스트 페이지, Modal, 게스트 모드
