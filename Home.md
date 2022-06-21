@@ -38,7 +38,7 @@
 
 - Position: Full-Stack
 - Stack : React.js, Styled-Component
-- main kick: 
+- main kick: 전반적인 디자인, 카카오맵 API, 게시판 (게시글 전체보기, 페이지네이션, 게시글 작성, 게시글 수정 및 삭제)
 
 ### 박선교 
 
